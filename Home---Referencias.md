@@ -14,5 +14,6 @@ http://www.knockmeout.net/ ​
 https://kaizentic.files.wordpress.com/2016/02/knockout-js.pdf ​
 https://docs.microsoft.com/en-us/aspnet/core/client-side/knockout ​
 ​
+<br>
 DOC em português​
 http://alexhiroshi.github.io/knockoutjs-brasil/documentation/observables.html
